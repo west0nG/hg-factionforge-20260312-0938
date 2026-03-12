@@ -1,0 +1,12 @@
+{
+  "name": "factionforge",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"cd server && .venv/bin/uvicorn main:app --reload --port 8000\" \"cd client && vite\"",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install && cd ../server && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
